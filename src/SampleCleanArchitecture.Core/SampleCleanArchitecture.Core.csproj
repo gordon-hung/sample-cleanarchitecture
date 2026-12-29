@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<ItemGroup>
+		<ProjectReference Include="..\SampleCleanArchitecture.SharedKernel\SampleCleanArchitecture.SharedKernel.csproj" />
+	</ItemGroup>
+
+</Project>

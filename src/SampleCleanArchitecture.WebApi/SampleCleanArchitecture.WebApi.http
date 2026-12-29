@@ -1,0 +1,6 @@
+@SampleCleanArchitecture.WebApi_HostAddress = http://localhost:5041
+
+GET {{SampleCleanArchitecture.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

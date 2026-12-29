@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-cleanarchitecture-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-cleanarchitecture**.
 
 ## Read the README first
 
@@ -15,20 +15,20 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-cleanarchitecture-sample`
-- Solution: `GHLearning.CleanArchitectureSample.sln`
+- GitHub: `gordon-hung/sample-cleanarchitecture`
+- Solution: `SampleCleanArchitecture.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleCleanArchitecture.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.CleanArchitectureSample.Application/GHLearning.CleanArchitectureSample.Application.csproj` (library/app)
-  - `src/GHLearning.CleanArchitectureSample.Core/GHLearning.CleanArchitectureSample.Core.csproj` (library/app)
-  - `src/GHLearning.CleanArchitectureSample.Infrastructure/GHLearning.CleanArchitectureSample.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.CleanArchitectureSample.Migrations/GHLearning.CleanArchitectureSample.Migrations.csproj` (library/app)
-  - `src/GHLearning.CleanArchitectureSample.SharedKernel/GHLearning.CleanArchitectureSample.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.CleanArchitectureSample.WebApi/GHLearning.CleanArchitectureSample.WebApi.csproj` (web)
-  - `test/GHLearning.CleanArchitectureSample.ApplicationTests/GHLearning.CleanArchitectureSample.ApplicationTests.csproj` (tests)
-  - `test/GHLearning.CleanArchitectureSample.InfrastructureTests/GHLearning.CleanArchitectureSample.InfrastructureTests.csproj` (tests)
-  - `test/GHLearning.CleanArchitectureSample.WebApiTests/GHLearning.CleanArchitectureSample.WebApiTests.csproj` (tests)
+  - `src/SampleCleanArchitecture.Application/SampleCleanArchitecture.Application.csproj` (library/app)
+  - `src/SampleCleanArchitecture.Core/SampleCleanArchitecture.Core.csproj` (library/app)
+  - `src/SampleCleanArchitecture.Infrastructure/SampleCleanArchitecture.Infrastructure.csproj` (library/app)
+  - `src/SampleCleanArchitecture.Migrations/SampleCleanArchitecture.Migrations.csproj` (library/app)
+  - `src/SampleCleanArchitecture.SharedKernel/SampleCleanArchitecture.SharedKernel.csproj` (library/app)
+  - `src/SampleCleanArchitecture.WebApi/SampleCleanArchitecture.WebApi.csproj` (web)
+  - `test/SampleCleanArchitecture.ApplicationTests/SampleCleanArchitecture.ApplicationTests.csproj` (tests)
+  - `test/SampleCleanArchitecture.InfrastructureTests/SampleCleanArchitecture.InfrastructureTests.csproj` (tests)
+  - `test/SampleCleanArchitecture.WebApiTests/SampleCleanArchitecture.WebApiTests.csproj` (tests)
 
 ## Build and test
 

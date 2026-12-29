@@ -1,6 +1,6 @@
-# ghlearning-cleanarchitecture-sample
+# sample-cleanarchitecture
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-cleanarchitecture-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-cleanarchitecture-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-cleanarchitecture-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-cleanarchitecture-sample/graph/badge.svg?token=C8QLMXHVIO)](https://codecov.io/gh/gordon-hung/ghlearning-cleanarchitecture-sample)
+[![GitHub Actions](https://github.com/gordon-hung/sample-cleanarchitecture/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-cleanarchitecture/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-cleanarchitecture) [![codecov](https://codecov.io/gh/gordon-hung/sample-cleanarchitecture/graph/badge.svg?token=C8QLMXHVIO)](https://codecov.io/gh/gordon-hung/sample-cleanarchitecture)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -44,12 +44,12 @@ The sample domain contains **Users** (register, login with JWT, query) and **Tod
 
 | Project | Layer | Responsibility |
 |---|---|---|
-| `GHLearning.CleanArchitectureSample.Core` | Core | Entities, domain errors and repository interfaces (`IUserRepository`, `ITodoItemRepository`). No framework dependencies. |
-| `GHLearning.CleanArchitectureSample.Application` | Application | Use cases as MediatR commands/queries (`Users/*`, `TodoItems/*`), validators, and pipeline behaviors. Defines abstractions such as `IPasswordHasher`, `ITokenProvider`, `IUserContext`. |
-| `GHLearning.CleanArchitectureSample.Infrastructure` | Infrastructure | EF Core persistence, repositories, JWT token provider, password hashing, permission authorization, correlation IDs. |
-| `GHLearning.CleanArchitectureSample.SharedKernel` | Shared kernel | Code shared across layers: `Result`, `Error`, `ValidationError`, trace headers, `ISequentialGuidGenerator`. |
-| `GHLearning.CleanArchitectureSample.Migrations` | Infrastructure | EF Core `SampleContext`, entity models and configurations, migrations and the design-time `DbContext` factory. |
-| `GHLearning.CleanArchitectureSample.WebApi` | Presentation | Controllers (`Users`, `TodoItems`, `Info`), result filters, middleware (correlation, tracing), authentication setup and `Program.cs`. |
+| `SampleCleanArchitecture.Core` | Core | Entities, domain errors and repository interfaces (`IUserRepository`, `ITodoItemRepository`). No framework dependencies. |
+| `SampleCleanArchitecture.Application` | Application | Use cases as MediatR commands/queries (`Users/*`, `TodoItems/*`), validators, and pipeline behaviors. Defines abstractions such as `IPasswordHasher`, `ITokenProvider`, `IUserContext`. |
+| `SampleCleanArchitecture.Infrastructure` | Infrastructure | EF Core persistence, repositories, JWT token provider, password hashing, permission authorization, correlation IDs. |
+| `SampleCleanArchitecture.SharedKernel` | Shared kernel | Code shared across layers: `Result`, `Error`, `ValidationError`, trace headers, `ISequentialGuidGenerator`. |
+| `SampleCleanArchitecture.Migrations` | Infrastructure | EF Core `SampleContext`, entity models and configurations, migrations and the design-time `DbContext` factory. |
+| `SampleCleanArchitecture.WebApi` | Presentation | Controllers (`Users`, `TodoItems`, `Info`), result filters, middleware (correlation, tracing), authentication setup and `Program.cs`. |
 | `test/*` | Tests | Isolated tests for the application, infrastructure and Web API layers. No MySQL server is needed. |
 
 Summary:
@@ -60,13 +60,13 @@ Summary:
 
 ## Getting started
 
-Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and a MySQL instance (see `ConnectionStrings:MySql` in `src/GHLearning.CleanArchitectureSample.WebApi/appsettings.json`).
+Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and a MySQL instance (see `ConnectionStrings:MySql` in `src/SampleCleanArchitecture.WebApi/appsettings.json`).
 
 ```bash
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.CleanArchitectureSample.WebApi
+dotnet run --project src/SampleCleanArchitecture.WebApi
 ```
 
 Swagger UI is available once the Web API is running.
