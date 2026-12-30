@@ -1,6 +1,6 @@
 # sample-cleanarchitecture
 
-[![GitHub Actions](https://github.com/gordon-hung/sample-cleanarchitecture/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-cleanarchitecture/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-cleanarchitecture) [![codecov](https://codecov.io/gh/gordon-hung/sample-cleanarchitecture/graph/badge.svg?token=C8QLMXHVIO)](https://codecov.io/gh/gordon-hung/sample-cleanarchitecture)
+[![GitHub Actions](https://github.com/gordon-hung/sample-cleanarchitecture/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-cleanarchitecture/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-cleanarchitecture) [![codecov](https://codecov.io/gh/gordon-hung/sample-cleanarchitecture/graph/badge.svg?token=C8QLMXHVIO)](https://codecov.io/gh/gordon-hung/sample-cleanarchitecture)
 
 **English** | [繁體中文](README.zh-TW.md)
 
