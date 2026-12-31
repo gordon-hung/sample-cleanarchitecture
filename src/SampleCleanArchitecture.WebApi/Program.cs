@@ -61,7 +61,7 @@ builder.Services.AddSwaggerGen(options =>
 	options.CustomSchemaIds(type =>
 	{
 		var pattern = @"^Sample\w+\.(Core|WebApi(\.Controllers)?)\.";
-		var namespaceName = Regex.Replace(type.Namespace!, pattern, string.Empty);
+		var namespaceName = Regex.Replace(type.Namespace!, pattern, string.Empty, RegexOptions.None, TimeSpan.FromSeconds(1));
 
 		var name = type.Name;
 		if (type.IsGenericType)

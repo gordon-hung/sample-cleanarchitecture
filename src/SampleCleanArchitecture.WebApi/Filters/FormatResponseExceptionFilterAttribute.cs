@@ -32,6 +32,12 @@ public class FormatResponseExceptionFilterAttribute(
 	private CustomError GetErrorMessageForException(Exception exception)
 	{
 		logger.LogError(exception, $"{nameof(FormatResponseExceptionFilterAttribute)} 攔截例外");
+
+		// 完整例外（含 stack trace）只寫入日誌，不放進回應
+		var exceptionMessage = env.IsDevelopment()
+			? $"{exception.GetType().Name}: {exception.Message}"
+			: "An issue has occurred, please get in touch with the administrator.";
+
 		// 預設的錯誤訊息
 		var errorMessage = new CustomError
 		{
@@ -39,7 +45,7 @@ public class FormatResponseExceptionFilterAttribute(
 			Title = "Server failure",
 			Type = "https://tools.ietf.org/html/rfc7231#section-6.6.1",
 			Description = "An unexpected error occurred",
-			Exception = env.IsDevelopment() ? exception.ToString() : "An issue has occurred, please get in touch with the administrator."
+			Exception = exceptionMessage
 		};
 
 		// 處理 NotImplementedException 類型的錯誤
@@ -51,7 +57,7 @@ public class FormatResponseExceptionFilterAttribute(
 				Title = "Not Implemented",
 				Type = "https://datatracker.ietf.org/doc/html/rfc7231#section-6.6.2",
 				Description = "Invalid action: Rubbing not supported.",
-				Exception = env.IsDevelopment() ? exception.ToString() : "An issue has occurred, please get in touch with the administrator."
+				Exception = exceptionMessage
 			};
 		}
 
