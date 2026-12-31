@@ -18,7 +18,7 @@ public class ResultTest
 	};
 
 	[Theory]
-	[MemberData(nameof(Errors))]
+	[MemberData(nameof(Errors), DisableDiscoveryEnumeration = true)]
 	public void Error_KeepsItsCodeDescriptionAndType(Error error, ErrorType type)
 	{
 		Assert.Equal("code", error.Code);
