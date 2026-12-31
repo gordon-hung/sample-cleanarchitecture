@@ -13,7 +13,7 @@ public class UserRepositoryTest
 	public async Task Created()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Created)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UserRepositoryTest)}.{nameof(Created)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -47,7 +47,7 @@ public class UserRepositoryTest
 	public async Task Created_InvalidOperationException()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Created_InvalidOperationException)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UserRepositoryTest)}.{nameof(Created_InvalidOperationException)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -81,7 +81,7 @@ public class UserRepositoryTest
 	public async Task Created_MySqlException_Duplicate()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Created_MySqlException_Duplicate)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UserRepositoryTest)}.{nameof(Created_MySqlException_Duplicate)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -121,7 +121,7 @@ public class UserRepositoryTest
 	public async Task Get_UserId()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Get_UserId)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UserRepositoryTest)}.{nameof(Get_UserId)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -155,7 +155,7 @@ public class UserRepositoryTest
 	public async Task Get_Email()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Get_Email)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UserRepositoryTest)}.{nameof(Get_Email)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -189,7 +189,7 @@ public class UserRepositoryTest
 	public async Task IsEmailUnique_False()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(IsEmailUnique_False)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UserRepositoryTest)}.{nameof(IsEmailUnique_False)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -218,7 +218,7 @@ public class UserRepositoryTest
 	public async Task IsEmailUnique_True()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(IsEmailUnique_True)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UserRepositoryTest)}.{nameof(IsEmailUnique_True)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -247,7 +247,7 @@ public class UserRepositoryTest
 	public async Task UpdatePasswordHash()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UpdatePasswordHash)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(UserRepositoryTest)}.{nameof(UpdatePasswordHash)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);

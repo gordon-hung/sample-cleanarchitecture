@@ -15,7 +15,7 @@ public class TodoItemRepositoryTest
 	public async Task Created()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Created)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Created)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -70,7 +70,7 @@ public class TodoItemRepositoryTest
 	public async Task Created_InvalidOperationException()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Created_InvalidOperationException)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Created_InvalidOperationException)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -123,7 +123,7 @@ public class TodoItemRepositoryTest
 	public async Task Completed()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Completed)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Completed)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -178,7 +178,7 @@ public class TodoItemRepositoryTest
 	public async Task Completed_ArgumentNullException()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Completed_ArgumentNullException)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Completed_ArgumentNullException)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -214,7 +214,7 @@ public class TodoItemRepositoryTest
 	public async Task Delete()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Delete)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Delete)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -268,7 +268,7 @@ public class TodoItemRepositoryTest
 	public async Task Delete_ArgumentNullException()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Delete_ArgumentNullException)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Delete_ArgumentNullException)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -304,7 +304,7 @@ public class TodoItemRepositoryTest
 	public async Task Get()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Get)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Get)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -363,7 +363,7 @@ public class TodoItemRepositoryTest
 	public async Task Get_Null()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Get_Null)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Get_Null)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -401,7 +401,7 @@ public class TodoItemRepositoryTest
 	public async Task Query()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Query)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Query)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
@@ -459,7 +459,7 @@ public class TodoItemRepositoryTest
 	public async Task Query_Empty()
 	{
 		var options = new DbContextOptionsBuilder<SampleContext>()
-			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(Query_Empty)}")
+			.UseInMemoryDatabase(databaseName: $"dbo.{nameof(TodoItemRepositoryTest)}.{nameof(Query_Empty)}")
 			.ConfigureWarnings(x => x.Ignore(InMemoryEventId.TransactionIgnoredWarning))
 			.Options;
 		var context = new SampleContext(options);
