@@ -100,6 +100,18 @@ public sealed class ApiTests : IDisposable
 	}
 
 	[Fact]
+	public async Task TodoItem_WithoutPriority_IsRejected()
+	{
+		await SignInAsync();
+
+		using var response = await _client.PostAsJsonAsync(
+			"/api/todoitems",
+			new { Description = "description", DueDate = DateTimeOffset.UtcNow.AddDays(1), Labels = new[] { "label" } });
+
+		Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+	}
+
+	[Fact]
 	public async Task Failures_AreReturnedWithTheirStatusCode()
 	{
 		await RegisterAsync();
