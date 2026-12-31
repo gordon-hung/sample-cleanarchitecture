@@ -16,6 +16,7 @@ namespace SampleCleanArchitecture.WebApiTests;
 public sealed class ApiTests : IDisposable
 {
 	private const string Email = "user@example.test";
+	private static readonly string[] _Labels = ["label"];
 
 	private readonly IsolatedAppFactory _factory = new();
 	private readonly HttpClient _client;
@@ -83,7 +84,7 @@ public sealed class ApiTests : IDisposable
 		var userId = await SignInAsync();
 		var created = await ReadAsync(await _client.PostAsJsonAsync(
 			"/api/todoitems",
-			new { Description = "description", DueDate = DateTimeOffset.UtcNow.AddDays(1), Labels = new[] { "label" }, Priority = "High" }));
+			new { Description = "description", DueDate = DateTimeOffset.UtcNow.AddDays(1), Labels = _Labels, Priority = "High" }));
 		var path = $"/api/todoitems/{created["data"]!["id"]}";
 
 		var item = (await ReadAsync(await _client.GetAsync(path)))["data"]!;
@@ -106,7 +107,7 @@ public sealed class ApiTests : IDisposable
 
 		using var response = await _client.PostAsJsonAsync(
 			"/api/todoitems",
-			new { Description = "description", DueDate = DateTimeOffset.UtcNow.AddDays(1), Labels = new[] { "label" } });
+			new { Description = "description", DueDate = DateTimeOffset.UtcNow.AddDays(1), Labels = _Labels });
 
 		Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
 	}
