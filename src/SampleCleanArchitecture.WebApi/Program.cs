@@ -211,4 +211,4 @@ app.UseHealthChecks("/healthz", new HealthCheckOptions
 app.MapMetrics();
 app.UseHttpMetrics();
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
